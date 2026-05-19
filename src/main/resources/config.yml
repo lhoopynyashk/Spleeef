@@ -1,0 +1,237 @@
+settings:
+  statisticsTopLimit: 10
+  statisticsFlushIntervalSeconds: 5
+  blockedCommandsDuringGame: []
+
+database:
+  mongodb:
+    uri: "mongodb://localhost:27017"
+    database: "spleef"
+    collection: "player_stats"
+
+arenas:
+  arena1:
+    minPlayers: 2
+    maxPlayers: 2
+    countdown: 10
+    loseY: 90.0
+    shrink:
+      enabled: true
+      startAfter: 30
+      interval: 15
+    snowball:
+      dropChance: 0.02
+      radius: 1
+    floor:
+      world: world
+      y: 105
+      minX: 90
+      maxX: 110
+      minZ: 190
+      maxZ: 210
+    messages:
+      join: "&a{player} зашел на арену {arena} ({players}/{max})"
+      you-left: "&eТы вышел с арены {arena}."
+      left: "&e{player} вышел с арены."
+      quit: "&e{player} вышел с сервера."
+      not-enough: "&cОтсчет отменен: не хватает игроков."
+      no-spawns: "&cИгра отменена: точки появления не настроены."
+      countdown: "&bИгра начнется через {time} сек."
+      start: "&aИгра началась!"
+      you-eliminated: "&cТы выбыл!"
+      eliminated: "&e{player} выбыл из игры."
+      winner: "&6{winner} победил!"
+      end: "&7Игра закончилась."
+      shrink: "&cАрена сужается!"
+      shrink-bossbar: "&cСужение арены через &f{time} сек."
+      snowball-found: "&bТы нашел снежок!"
+    lobby:
+      world: world
+      x: 100.5
+      y: 107.0
+      z: 190.5
+      yaw: 0.0
+      pitch: 0.0
+    spawns:
+      1:
+        world: world
+        x: 95.5
+        y: 107.0
+        z: 200.5
+        yaw: 90.0
+        pitch: 0.0
+      2:
+        world: world
+        x: 105.5
+        y: 107.0
+        z: 200.5
+        yaw: -90.0
+        pitch: 0.0
+
+  arena2:
+    minPlayers: 2
+    maxPlayers: 16
+    countdown: 10
+    loseY: 60.0
+    shrink:
+      enabled: true
+      startAfter: 30
+      interval: 15
+    snowball:
+      dropChance: 0.02
+      radius: 1
+    floor:
+      world: world
+      y: 64
+      minX: 190
+      maxX: 210
+      minZ: 190
+      maxZ: 210
+    lobby:
+      world: world
+      x: 200.5
+      y: 70.0
+      z: 190.5
+      yaw: 0.0
+      pitch: 0.0
+    spawns:
+      1:
+        world: world
+        x: 195.5
+        y: 65.0
+        z: 200.5
+        yaw: 90.0
+        pitch: 0.0
+      2:
+        world: world
+        x: 205.5
+        y: 65.0
+        z: 200.5
+        yaw: -90.0
+        pitch: 0.0
+
+  arena3:
+    minPlayers: 2
+    maxPlayers: 16
+    countdown: 10
+    loseY: 60.0
+    shrink:
+      enabled: true
+      startAfter: 30
+      interval: 15
+    snowball:
+      dropChance: 0.02
+      radius: 1
+    floor:
+      world: world
+      y: 64
+      minX: 290
+      maxX: 310
+      minZ: 190
+      maxZ: 210
+    lobby:
+      world: world
+      x: 300.5
+      y: 70.0
+      z: 190.5
+      yaw: 0.0
+      pitch: 0.0
+    spawns:
+      1:
+        world: world
+        x: 295.5
+        y: 65.0
+        z: 200.5
+        yaw: 90.0
+        pitch: 0.0
+      2:
+        world: world
+        x: 305.5
+        y: 65.0
+        z: 200.5
+        yaw: -90.0
+        pitch: 0.0
+
+  arena4:
+    minPlayers: 2
+    maxPlayers: 16
+    countdown: 10
+    loseY: 60.0
+    shrink:
+      enabled: true
+      startAfter: 30
+      interval: 15
+    snowball:
+      dropChance: 0.02
+      radius: 1
+    floor:
+      world: world
+      y: 64
+      minX: 390
+      maxX: 410
+      minZ: 190
+      maxZ: 210
+    lobby:
+      world: world
+      x: 400.5
+      y: 70.0
+      z: 190.5
+      yaw: 0.0
+      pitch: 0.0
+    spawns:
+      1:
+        world: world
+        x: 395.5
+        y: 65.0
+        z: 200.5
+        yaw: 90.0
+        pitch: 0.0
+      2:
+        world: world
+        x: 405.5
+        y: 65.0
+        z: 200.5
+        yaw: -90.0
+        pitch: 0.0
+
+  arena5:
+    minPlayers: 2
+    maxPlayers: 16
+    countdown: 10
+    loseY: 60.0
+    shrink:
+      enabled: true
+      startAfter: 30
+      interval: 15
+    snowball:
+      dropChance: 0.02
+      radius: 1
+    floor:
+      world: world
+      y: 64
+      minX: 490
+      maxX: 510
+      minZ: 190
+      maxZ: 210
+    lobby:
+      world: world
+      x: 500.5
+      y: 70.0
+      z: 190.5
+      yaw: 0.0
+      pitch: 0.0
+    spawns:
+      1:
+        world: world
+        x: 495.5
+        y: 65.0
+        z: 200.5
+        yaw: 90.0
+        pitch: 0.0
+      2:
+        world: world
+        x: 505.5
+        y: 65.0
+        z: 200.5
+        yaw: -90.0
+        pitch: 0.0

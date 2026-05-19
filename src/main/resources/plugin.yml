@@ -1,0 +1,7 @@
+name: Spleef
+version: 1.0
+main: dev.lhoopy.spleef.Main
+
+commands:
+  spleef:
+    description: Основная команда сплифа
